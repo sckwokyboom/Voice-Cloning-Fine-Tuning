@@ -1,0 +1,6 @@
+models/*
+.idea/*
+data/raw_audio/*
+data/transcripts.jsonl
+data/dataset_ljspeech/*
+data/eval_phrases.jsonl
